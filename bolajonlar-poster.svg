@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3b70cf"/><stop offset=".55" stop-color="#142c70"/><stop offset="1" stop-color="#081943"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff1a4"/><stop offset="1" stop-color="#e6a52c"/></linearGradient></defs>
+<rect width="1200" height="1500" rx="48" fill="url(#sky)"/>
+<g fill="#fff" opacity=".85"><circle cx="90" cy="120" r="10"/><circle cx="260" cy="220" r="7"/><circle cx="1080" cy="170" r="11"/><circle cx="980" cy="390" r="7"/><circle cx="150" cy="650" r="9"/><circle cx="1050" cy="820" r="9"/><circle cx="210" cy="1120" r="8"/><circle cx="980" cy="1300" r="10"/><circle cx="600" cy="90" r="7"/></g>
+<text x="600" y="115" fill="#ffe58c" font-family="Georgia,serif" font-size="56" font-weight="bold" text-anchor="middle">97 DMTT «OLTIN BALIQCHA»</text>
+<text x="220" y="400" font-size="210" text-anchor="middle">🧒🏻</text><text x="970" y="400" font-size="210" text-anchor="middle">🎅🏻</text>
+<rect x="170" y="250" width="860" height="510" rx="70" fill="#fff8e5" stroke="url(#gold)" stroke-width="22"/>
+<text x="600" y="355" fill="#153276" font-family="Arial,sans-serif" font-size="52" font-weight="bold" text-anchor="middle">BOLAJONLAR UCHUN!</text>
+<text x="600" y="470" fill="#c21f35" font-family="Georgia,serif" font-size="82" font-weight="bold" text-anchor="middle">Yangi yil shou</text>
+<text x="600" y="565" fill="#c21f35" font-family="Georgia,serif" font-size="82" font-weight="bold" text-anchor="middle">bayrami!</text>
+<text x="600" y="660" fill="#153276" font-family="Arial,sans-serif" font-size="48" font-weight="bold" text-anchor="middle">SENI BAYRAMDA KUTAMIZ!</text>
+<rect x="200" y="820" width="800" height="150" rx="45" fill="#fff" stroke="#f2c44c" stroke-width="12"/>
+<text x="600" y="915" fill="#153276" font-family="Arial,sans-serif" font-size="56" font-weight="bold" text-anchor="middle">16-DEKABR · SOAT 10:00</text>
+<rect x="100" y="1050" width="1000" height="280" rx="60" fill="#c91f36" stroke="#ffd66a" stroke-width="18"/>
+<text x="600" y="1155" fill="#fff" font-family="Arial,sans-serif" font-size="50" font-weight="bold" text-anchor="middle">SHAXSIY KIRISH BILETINGNI</text>
+<text x="600" y="1245" fill="#ffe58c" font-family="Arial,sans-serif" font-size="68" font-weight="bold" text-anchor="middle">OLISH UCHUN</text>
+<text x="600" y="1320" fill="#fff" font-family="Arial,sans-serif" font-size="66" font-weight="bold" text-anchor="middle">ISMININGNI YOZ!</text>
+</svg>
