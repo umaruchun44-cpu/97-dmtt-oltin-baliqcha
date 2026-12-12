@@ -6,9 +6,6 @@
 <meta name="claude:search" content="Bolalar bogʻchasi 97-Oltin baliqcha Yangi yil shousiga interaktiv taklifnoma. Bolaning ismi yoziladi, sovgʻa qutisi ochiladi, salyut otiladi va qorbobo rasmli bilet paydo boʻladi. 16-dekabr, soat 10:00 gacha teskari sanoq. Qishki bayram taklifnomasi uslubida.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:title" content="97-DMTT “Oltin baliqcha” yangi yil shousiga taklifnoma 🎄🎁">
-<meta property="og:site_name" content="97-DMTT Oltin baliqcha">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="97-DMTT “Oltin baliqcha” yangi yil shousiga taklifnoma 🎄🎁">
 <meta property="og:description" content="97-DMTT “Oltin baliqcha” yangi yil shousiga xush kelibsiz! Bolajoningiz uchun maxsus taklifnomani oching.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@500;700;900&display=swap">
 <style>
@@ -69,7 +66,7 @@ button.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #b87800}
 @media(max-width:560px){.ticket{flex-direction:column;transform:none;animation-name:pop2}.art{flex-basis:auto;max-height:230px}.art svg{max-width:240px}.perf{border-left:0;border-top:4px dashed #e0c98a;flex-basis:0}.perf:before,.perf:after{top:-16px;left:auto;bottom:auto}.perf:before{left:-16px}.perf:after{right:-16px}}
 @keyframes pop2{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
-#art{display:block;width:100%;max-width:min(760px,calc(100vw - 36px));height:auto;margin:0 auto;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.45);animation:in .8s ease both}
+#art{display:block;width:100%;max-width:760px;height:auto;margin:0 auto;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.45);animation:in .8s ease both}
 #artimg{display:block;width:100%;max-width:760px;margin:0 auto;border-radius:20px}
 #artimg[hidden],#art[hidden]{display:none}
 .done #fx{z-index:1}
@@ -79,27 +76,7 @@ button.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #b87800}
 .acts .btn{margin:10px 0 0}
 .btn.tg{background:linear-gradient(#59c7f5,#229ed9);color:#fff;box-shadow:0 6px 0 #146a95,0 12px 24px rgba(0,0,0,.3)}
 .cd{max-width:520px;margin:0 auto}
-
-/* Mobile layout safety: keep every section inside the phone viewport */
-html,body{width:100%;max-width:100%;overflow-x:hidden}
-main{width:100%;max-width:760px;min-width:0}
-#s3{width:100%;max-width:100%;min-width:0}
-#art,#artimg{width:100%!important;max-width:100%!important;height:auto}
-.cdwrap{width:100%;max-width:560px}
-.cd{width:100%;max-width:520px;grid-template-columns:repeat(4,minmax(0,1fr))}
-.acts{width:100%;max-width:100%;padding:0 4px}
-.acts .btn{width:min(100%,460px);max-width:100%;white-space:normal}
-@media(max-width:560px){
- main{padding-left:12px;padding-right:12px}
- #art,#artimg{width:100%!important;max-width:100%!important}
- .cdwrap{padding:10px}
- .cd{gap:5px}
- .cd div{min-width:0}
- .cd b{font-size:clamp(1.1rem,6vw,1.4rem)}
- .cd span{font-size:clamp(.58rem,3vw,.68rem)}
-}
 </style>
-<!-- Original Cloud-created layout restored; gift-box step retained. -->
 </head>
 <body>
 <canvas id="fx"></canvas>
@@ -180,14 +157,13 @@ function draw(im){var S=2,cv=$('art'),c=cv.getContext('2d');cv.width=1536*S;cv.h
  c.textAlign='center';c.fillStyle='#c0121f';
  var s=fit(name,pf,60,315);c.font=pf(s);c.fillText(name,863,376);
  c.font=nf(46);c.fillText(ticketNo,1089,462);
- plaque(650,650,400,210,22,'#fff4d9','#fff4d9','#fffdf6');
- c.save();c.beginPath();c.rect(660,654,380,202);c.clip();
- c.textAlign='center';c.fillStyle='#1a2a5e';c.font=nf(25);c.fillText('Assalomu alaykum, aziz',850,675);
- c.fillStyle='#c0121f';var ns=fit(name,pf,30,340);c.font=pf(ns);c.fillText(name,850,710);
+ plaque(410,636,716,246,26,'#fdeed0','#fdeed0','#fffdf6');
+ var a='Assalomu alaykum, aziz ',k=1,f1,f2,w1,w2,w3;
+ for(;k>.5;k-=.03){f1='900 '+Math.round(42*k)+'px Nunito, sans-serif';f2=Math.round(52*k)+'px Pacifico, cursive';c.font=f1;w1=c.measureText(a).width;w3=c.measureText('!').width;c.font=f2;w2=c.measureText(name).width;if(w1+w2+w3<=680)break}
+ var x=768-(w1+w2+w3)/2;c.textAlign='left';c.font=f1;c.fillStyle='#1a2a5e';c.fillText(a,x,664);c.font=f2;c.fillStyle='#c0121f';c.fillText(name,x+w1,662);c.font=f1;c.fillText('!',x+w1+w2,664);
  var L=['Yangi yil bayrami muborak bo‘lsin!','Sizga sog‘liq, quvonch va baxt tilayman.','Yangi yil shou bayramida uchrashamiz!','Qiziqarli dastur, qo‘shiqlar va raqslar','sizni kutmoqda!'];
  c.textAlign='center';c.fillStyle='#1a2a5e';
- L.forEach(function(t,i){var z=fit(t,bf,22,350);c.font=bf(z);c.fillText(t,850,744+i*22)});
- c.restore();
+ L.forEach(function(t,i){var z=fit(t,bf,34,690);c.font=bf(z);c.fillText(t,768,708+i*38)});
  return new Promise(function(res){cv.toBlob(function(b){blob=b;try{$('artimg').src=URL.createObjectURL(b)}catch(e){}res()},'image/jpeg',.93)})}
 function render(){var l=function(f){return document.fonts?document.fonts.load(f).catch(function(){}):Promise.resolve()};
  return Promise.all([l('48px Pacifico'),l('900 40px Nunito'),l('700 32px Nunito')]).then(function(){return new Promise(function(res){var im=new Image();im.onload=function(){draw(im).then(res)};im.src=IMG})})}
