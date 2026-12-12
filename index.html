@@ -162,12 +162,13 @@ function draw(im){var S=2,cv=$('art'),c=cv.getContext('2d');cv.width=1536*S;cv.h
  var s=fit(name,pf,60,315);c.font=pf(s);c.fillText(name,863,376);
  c.font=nf(46);c.fillText(ticketNo,1089,462);
  plaque(410,636,716,246,26,'#fdeed0','#fdeed0','#fffdf6');
- var a='Assalomu alaykum, aziz ',k=1,f1,f2,w1,w2,w3;
- for(;k>.5;k-=.03){f1='900 '+Math.round(42*k)+'px Nunito, sans-serif';f2=Math.round(52*k)+'px Pacifico, cursive';c.font=f1;w1=c.measureText(a).width;w3=c.measureText('!').width;c.font=f2;w2=c.measureText(name).width;if(w1+w2+w3<=680)break}
- var x=768-(w1+w2+w3)/2;c.textAlign='left';c.font=f1;c.fillStyle='#1a2a5e';c.fillText(a,x,664);c.font=f2;c.fillStyle='#c0121f';c.fillText(name,x+w1,662);c.font=f1;c.fillText('!',x+w1+w2,664);
+ c.save();c.beginPath();c.rect(420,642,696,232);c.clip();
+ c.textAlign='center';c.fillStyle='#1a2a5e';c.font=nf(38);c.fillText('Assalomu alaykum, aziz',768,660);
+ c.fillStyle='#c0121f';var ns=fit(name,pf,50,650);c.font=pf(ns);c.fillText(name,768,699);
  var L=['Yangi yil bayrami muborak bo‘lsin!','Sizga sog‘liq, quvonch va baxt tilayman.','Yangi yil shou bayramida uchrashamiz!','Qiziqarli dastur, qo‘shiqlar va raqslar','sizni kutmoqda!'];
  c.textAlign='center';c.fillStyle='#1a2a5e';
- L.forEach(function(t,i){var z=fit(t,bf,34,690);c.font=bf(z);c.fillText(t,768,708+i*38)});
+ L.forEach(function(t,i){var z=fit(t,bf,30,670);c.font=bf(z);c.fillText(t,768,735+i*29)});
+ c.restore();
  return new Promise(function(res){cv.toBlob(function(b){blob=b;try{$('artimg').src=URL.createObjectURL(b)}catch(e){}res()},'image/jpeg',.93)})}
 function render(){var l=function(f){return document.fonts?document.fonts.load(f).catch(function(){}):Promise.resolve()};
  return Promise.all([l('48px Pacifico'),l('900 40px Nunito'),l('700 32px Nunito')]).then(function(){return new Promise(function(res){var im=new Image();im.onload=function(){draw(im).then(res)};im.src=IMG})})}
