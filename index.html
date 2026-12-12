@@ -69,7 +69,7 @@ button.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #b87800}
 @media(max-width:560px){.ticket{flex-direction:column;transform:none;animation-name:pop2}.art{flex-basis:auto;max-height:230px}.art svg{max-width:240px}.perf{border-left:0;border-top:4px dashed #e0c98a;flex-basis:0}.perf:before,.perf:after{top:-16px;left:auto;bottom:auto}.perf:before{left:-16px}.perf:after{right:-16px}}
 @keyframes pop2{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
-#art{display:block;width:100%;max-width:760px;height:auto;margin:0 auto;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.45);animation:in .8s ease both}
+#art{display:block;width:100%;max-width:min(760px,calc(100vw - 36px));height:auto;margin:0 auto;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.45);animation:in .8s ease both}
 #artimg{display:block;width:100%;max-width:760px;margin:0 auto;border-radius:20px}
 #artimg[hidden],#art[hidden]{display:none}
 .done #fx{z-index:1}
